@@ -1,9 +1,9 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
-Secret String : [SECRET_STRING]
+Nama : Muhammad Zakiyyuddin Abdul Adhiim 
+NIU : 545668
+Sesi : 1
+Secret String : 82c428784d94817697b0078bcb4d5628906ceb0dae036eb57c02c7c4ae3dd45520261211030138
 
 ## Checklist Responsi
 
